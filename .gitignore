@@ -48,10 +48,17 @@ data/filings/*
 data/processed/*
 data/vector_store/*
 
+# Active project data generated from the EDGAR corpus
+1_data/raw/*
+1_data/structured/*
+1_data/unstructured/processed/*
+1_data/vector_store/*
+
 # Keep directory structure
 !data/filings/.gitkeep
 !data/processed/.gitkeep
 !data/vector_store/.gitkeep
+!1_data/**/.gitkeep
 
 # Logs
 *.log
